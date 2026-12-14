@@ -53,7 +53,7 @@ function Index() {
     <>
       <div className="topbar"><div className="container"><span>Technology • Innovation • Trust</span><span>Rwanda | Serving individuals and businesses</span></div></div>
       <header><div className={`container nav${menu ? " open" : ""}`}>
-        <a className="brand" href="#home"><div className="logo">YOUR<br />LOGO</div><div><strong>IPAC TECHNOLOGIES</strong><small>TECHNOLOGY • INNOVATION • TRUST</small></div></a>
+        <a className="brand" href="#home"><img className="brand-logo" src="/ipac-logo.svg" alt="IPAC Technologies logo" /><div><strong>IPAC TECHNOLOGIES</strong><small>TECHNOLOGY • INNOVATION • TRUST</small></div></a>
         <nav onClick={close}><a href="#home">Home</a><a href="#products">Products</a><a href="#services">Services</a><a href="#about">About Us</a><a href="#contact">Contact</a></nav>
         <a className="nav-cta" href="#contact">Contact Us</a>
         <button className="menu" onClick={() => setMenu(!menu)} aria-label="Open menu">☰</button>
