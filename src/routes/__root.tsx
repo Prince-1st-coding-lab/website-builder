@@ -83,19 +83,19 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "IPAC Technologies" },
       { name: "description", content: "IT products, software and support in Rwanda" },
-      { name: "author", content: "Lovable" },
+      { name: "author", content: "IPAC Technologies" },
       { property: "og:title", content: "IPAC Technologies" },
       { property: "og:description", content: "IT products, software and support in Rwanda" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
+      
     ],
     links: [
       {
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/ipac-logo.svg", type: "image/svg+xml" },
     ],
   }),
   shellComponent: RootShell,
