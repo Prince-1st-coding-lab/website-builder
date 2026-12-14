@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useRef, useState, type FormEvent } from "react";
 
 export const Route = createFileRoute("/")({
@@ -71,16 +71,16 @@ function Index() {
         <div className="trust-strip"><div className="container trust-items"><div><b>✓</b>Reliable technology solutions</div><div><b>✓</b>Support you can count on</div><div><b>✓</b>Solutions for every business</div></div></div>
         <section id="services"><div className="container"><div className="section-head"><span className="kicker">What we do</span><h2>Technology Solutions for Every Need</h2><p>From essential computer equipment to cybersecurity and IT support, IPAC helps keep you connected, protected and productive.</p></div>
           <div className="grid4">
-            {[["💻","Computers & IT Equipment","Laptops, desktops, monitors, accessories and business hardware.","#products","Explore products →"],
-              ["🛡️","Cybersecurity","Antivirus, endpoint protection and security solutions for organizations.","#contact","Ask about security →"],
-              ["▤","Software & Licences","Microsoft products, productivity tools and genuine software licences.","#products","Explore software →"],
-              ["⚙","IT Support & Services","Installation, troubleshooting, maintenance and technology consulting.","#contact","Get support →"]].map(([i,t,d,h,l]) => (
-              <div className="card" key={t}><div className="visual">{i}</div><div className="card-content"><h3>{t}</h3><p>{d}</p><a className="text-link" href={h}>{l}</a></div></div>))}
+            {[["💻","Computers & IT Equipment","Laptops, desktops, monitors, accessories and business hardware.","computers","Explore products →"],
+              ["🛡️","Cybersecurity","Antivirus, endpoint protection and security solutions for organizations.","cybersecurity","Explore security →"],
+              ["▤","Software & Licences","Microsoft products, productivity tools and genuine software licences.","software","Explore software →"],
+              ["⚙","IT Support & Services","Installation, troubleshooting, maintenance and technology consulting.","it-support","Explore services →"]].map(([i,t,d,h,l]) => (
+              <Link className="card" key={t} to="/categories/$category" params={{ category: h ?? "" }}><div className="visual">{i}</div><div className="card-content"><h3>{t}</h3><p>{d}</p><span className="text-link">{l}</span></div></Link>))}
           </div></div></section>
         <section className="products" id="products"><div className="container"><div className="section-head"><span className="kicker">Explore our range</span><h2>Featured Product Categories</h2><p>Find the technology you need for your home, office, school or business.</p></div>
           <div className="product-grid">
-            {[["💻","Laptops","Business, education and professional laptops."],["🖥️","Desktop Computers","Reliable desktops and all-in-one computers."],["⌨️","Accessories & IT Equipment","Keyboards, mice, monitors, storage and more."],["🔐","Software Licences","Microsoft, Kaspersky and other software solutions."]].map(([i,t,d]) => (
-              <div className="product" key={t}><div className="product-art">{i}</div><h3>{t}</h3><p>{d}</p><span className="pill">View category</span></div>))}
+            {[["💻","Laptops","Business, education and professional laptops.","computers","laptops"],["🖥️","Desktop Computers","Reliable desktops and all-in-one computers.","computers","desktops"],["⌨️","Accessories & IT Equipment","Keyboards, mice, monitors, storage and more.","computers","accessories"],["🔐","Software Licences","Microsoft, Kaspersky and other software solutions.","software","microsoft-365"]].map(([i,t,d,c,sub]) => (
+              <Link className="product" key={t} to="/categories/$category/$sub" params={{ category: c ?? "", sub: sub ?? "" }} style={{ display: "block", color: "inherit" }}><div className="product-art">{i}</div><h3>{t}</h3><p>{d}</p><span className="pill">View category</span></Link>))}
           </div><p style={{ textAlign: "center", margin: "28px 0 0" }}><a className="btn" href="#contact">Request a Product Quote</a></p></div></section>
         <section id="about"><div className="container"><div className="section-head"><span className="kicker">Why IPAC Technologies</span><h2>A Technology Partner You Can Rely On</h2><p>We combine product knowledge, practical IT expertise and customer-focused service to help you choose and use the right technology.</p></div>
           <div className="why-grid">
