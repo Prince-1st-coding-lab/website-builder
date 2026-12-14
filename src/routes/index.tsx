@@ -90,13 +90,13 @@ function Index() {
         <div className="partners"><div className="container"><div className="section-head" style={{ marginBottom: 22 }}><span className="kicker">Technology ecosystem</span><h2 style={{ fontSize: 25 }}>Products from Recognized Technology Brands</h2></div>
           <div className="partner-row"><div className="partner"><span>Microsoft</span></div><div className="partner">KASPERSKY</div><div className="partner">HP</div><div className="partner">Lenovo</div><div className="partner">Dell</div></div>
           <p style={{ textAlign: "center", fontSize: 10, color: "#75869a", margin: "18px 0 0" }}>Brand names are shown for product-category illustration; display partner badges only where authorized.</p></div></div>
-        <div className="cta-band" id="contact"><div className="container cta-inner"><div><h2>Need the Right Technology for Your Business?</h2><p>Talk to IPAC Technologies about products, software or IT support.</p></div><a className="btn secondary" href="https://wa.me/" target="_blank" rel="noopener noreferrer">Contact Us on WhatsApp&nbsp; →</a></div></div>
+        <div className="cta-band" id="contact"><div className="container cta-inner"><div><h2>Need the Right Technology for Your Business?</h2><p>Talk to IPAC Technologies about products, software or IT support.</p></div><a className="btn secondary" href="https://wa.me/250789283820?text=Hello%20IPAC%20Technologies%2C%20I%20would%20like%20to%20make%20an%20inquiry." target="_blank" rel="noopener noreferrer">WhatsApp&nbsp; →</a><a className="btn secondary" href="tel:+250789283820">Call +250 789 283 820</a></div></div>
       </main>
       <footer><div className="container"><div className="footer-grid">
         <div><div className="footer-brand">IPAC TECHNOLOGIES</div><p>Your partner for reliable IT products, cybersecurity and professional technology services.</p></div>
         <div><h4>Quick Links</h4><a href="#home">Home</a><a href="#products">Products</a><a href="#services">Services</a><a href="#about">About Us</a></div>
         <div><h4>Our Solutions</h4><a href="#products">Laptops &amp; Desktops</a><a href="#products">Software Licences</a><a href="#services">Cybersecurity</a><a href="#services">IT Support</a></div>
-        <div><h4>Contact</h4><a href="#contact">WhatsApp</a><a href="#contact">Email</a><a href="#contact">Kigali, Rwanda</a></div>
+        <div><h4>Contact</h4><a href="https://wa.me/250789283820" target="_blank" rel="noopener noreferrer">WhatsApp: +250 789 283 820</a><a href="tel:+250789283820">Call: +250 789 283 820</a><a href="#contact">Kigali, Rwanda</a></div>
       </div><div className="copyright">© 2026 IPAC Technologies Ltd. All rights reserved.</div></div></footer>
       <button className="chat-launch" onClick={() => setChat(!chat)} aria-label="Open IPAC AI Assistant">✦</button>
       <div className={`chat-panel${chat ? " open" : ""}`}>
